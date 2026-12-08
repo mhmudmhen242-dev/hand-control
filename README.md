@@ -1,4 +1,4 @@
-# Hand Control
+ Hand Control
 
 Control your laptop with hand gestures, using only the webcam.
 
@@ -16,14 +16,14 @@ Control your laptop with hand gestures, using only the webcam.
 
 The window shows your camera with the hand skeleton drawn on your hand, so you can see what it sees.
 
-## Windows 10 / 11
+ Windows 10 / 11
 
 1. **[Download HandControl-windows.zip](../../releases/latest/download/HandControl-windows.zip)**
 2. Right-click the zip and choose **Extract All**.
 3. Open the `HandControl` folder and double-click **HandControl.exe**.
 4. ⚠️ If Windows shows **"Windows protected your PC"**, click **More info**, then **Run anyway**.
 
-## Mac
+ Mac
 
 > [!WARNING]
 > Needs a Mac with Apple Silicon (M1 or newer) and macOS 13 or newer. Intel Macs are not supported.
@@ -37,7 +37,7 @@ The window shows your camera with the hand skeleton drawn on your hand, so you c
 
 You can drag the window's edge or press **-** / **+** to resize it. You can minimise it and it keeps working; click its Dock icon to bring it back. To quit, press **Q** in the window, or right-click the Dock icon and choose **Quit**.
 
-### Updating to a new version on a Mac
+ Updating to a new version on a Mac
 
 > [!WARNING]
 > Do these steps every time you update, or the arrow keys and space bar will stop working.
@@ -51,18 +51,17 @@ You can drag the window's edge or press **-** / **+** to resize it. You can mini
 
 If the orange message *"macOS is blocking the arrow and space keys"* still appears, restart the Mac and repeat steps 3–6.
 
-## Using it
+ Using it
 
 - Arrow keys and space go to the window you clicked last. Click your slides, video or photo viewer once after starting Hand Control. Volume works everywhere.
 - Hold a gesture for a moment before it fires. Keep your hand upright or level; diagonal gestures are ignored on purpose.
 - In the Hand Control window: **P** pauses, **Q** or **Esc** quits.
 - If the camera cannot be opened, close other apps that use it (Zoom, Teams, the Camera app).
 
-## Privacy
-
+#   
 The camera picture is processed on your computer only. Nothing is recorded, saved or sent anywhere, and the app does not use the internet.
 
-## About
+ About
 
 Free to use. © 2026 Mahmoud Wael. Provided as is, without warranty.
 
